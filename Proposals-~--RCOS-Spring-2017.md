@@ -76,7 +76,9 @@ Our current timeline for the first half of 2017 is as follows:
   - 04.18.2017 **Input Interface Documentation**
 
 ## Administration
-Our team currently consists of just [Adrian J. Collado](https://github.com/AdrianCollado). Adrian has the following responsibilities:
+Our team currently consists of just [Adrian J. Collado](https://github.com/AdrianCollado).
+
+Adrian has the following responsibilities:
 - Project & Team Management
 - Engine Development
 
