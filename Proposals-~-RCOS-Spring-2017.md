@@ -1,7 +1,7 @@
 # Solum ~ A Simple Rendering Engine
 Solum is a simple rendering engine written in C++ designed to allow runtime swapping of rendering drivers (i.e., OpenGL → DirectX 11 → Vulkan). This allows developers to experiment with various rendering backends without much setup work on their part. It utilizes modern C++ features and compiles with tools later than G++ 6 and MSVC 2017.
 
-Solum comes with some utility interfaces to make using the rendering easier:
+Solum comes with some utility interfaces to make using the rendering backends easier:
 - A Windowing Interface.
 - A Mathematics Interface.
 - A User Input Interface.
