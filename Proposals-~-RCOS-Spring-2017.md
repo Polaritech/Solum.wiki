@@ -84,5 +84,5 @@ Adrian has the following responsibilities:
 
 Developers will work on individual [issues](https://github.com/AdrianCollado/Solum/issuse), working towards the completion of a [milestone](https://github.com/AdrianCollado/Solum/milestones). Issues will be managed using [GitHub projects](https://github.com/AdrianCollado/Solum/projects).
 
-Each set of commits that are used to complete a particular issue will follow the guidelines found in the [contribution guidlines](https://github.com/AdrianCollado/Solum/blob/master/CONTRIBUTING.md). Code will be formatted according to the [style guidelines](https://github.com/AdrianCollado/Solum/wiki/StyleGuidelines).
+Each set of commits that are used to complete a particular issue will follow the guidelines found in the [contribution guidlines](https://github.com/AdrianCollado/Solum/blob/master/CONTRIBUTING.md). Code will be formatted according to the [style guidelines](https://github.com/AdrianCollado/Solum/wiki/Style-Guidelines).
 
